@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Pet Pedia — Tailwind CSS v4
+   Build:  npx @tailwindcss/cli -i ./css/input.css -o ./css/output.css --watch
+   ============================================================ */
+
+@theme {
+  /* Warna utama */
+  --color-brand: #4d9de0;        /* teks/aksen biru */
+  --color-brand-solid: #5a9ed8;  /* tombol & border biru */
+  --color-brand-dark: #3f88c9;   /* hover tombol biru */
+  --color-coral: #ff9a7b;        /* aksen oranye */
+  --color-ink: #202124;          /* teks utama */
+  --color-footer: #363636;
+
+  /* Warna latar blok */
+  --color-tint-hero-1: #5ba5d1;
+  --color-tint-hero-2: #d7e8f1;
+  --color-tint-hero-3: #a6e2df;
+  --color-tint-product: #e4f0f7;
+  --color-tint-product-img: #8bbce1;
+  --color-tint-food: #d2e4f1;
+  --color-tint-about: #a8d2ec;
+  --color-tint-cta: #b9e3ed;
+  --color-tint-gallery: #d8e6ed;
+  --color-tint-avatar: #d4e7ed;
+
+  --font-sans: "Urbanist", Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+  section[id] {
+    scroll-margin-top: 1rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  /* Lebar konten standar */
+  .container-page {
+    @apply mx-auto max-w-6xl px-5 lg:px-0;
+  }
+
+  /* Tombol (semua punya hover, active, dan focus) */
+  .btn-solid {
+    @apply inline-block rounded-full bg-brand-solid px-5 py-2 text-xs font-medium text-white transition duration-200 hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-md hover:shadow-brand-solid/40 active:translate-y-0 active:scale-95 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  }
+  .btn-outline {
+    @apply inline-block rounded-full border border-brand-solid px-5 py-2 text-xs font-medium text-brand transition duration-200 hover:-translate-y-0.5 hover:bg-brand-solid hover:text-white hover:shadow-md hover:shadow-brand-solid/30 active:translate-y-0 active:scale-95 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  }
+  /* Tombol kecil: harus setelah .btn-solid / .btn-outline */
+  .btn-sm {
+    @apply px-4 py-1 text-[10px];
+  }
+
+  /* Tab filter produk */
+  .tab-pill {
+    @apply rounded-full border border-brand-solid px-4 py-1.5 text-xs text-brand transition-colors duration-200 hover:bg-brand-solid hover:text-white active:scale-95;
+  }
+  .tab-pill[aria-pressed="true"] {
+    @apply bg-brand-solid text-white;
+  }
+
+  /* Kata beraksen di judul (<i>) */
+  .hl-brand {
+    @apply font-normal text-brand;
+  }
+  .hl-coral {
+    @apply font-normal text-coral;
+  }
+
+  /* Judul & subjudul section */
+  .section-title {
+    @apply text-2xl font-semibold sm:text-3xl;
+  }
+  .section-desc {
+    @apply mt-2 text-xs leading-5 text-gray-600;
+  }
+
+  /* Lencana angka (fitur Tentang Kami) */
+  .num-badge {
+    @apply flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-solid text-xs font-semibold text-white;
+  }
+
+  /* Gambar yang mengisi bingkai */
+  .img-fill {
+    @apply h-full w-full object-cover;
+  }
+
+  /* Dekorasi (bintang & bola) */
+  .deco {
+    @apply pointer-events-none absolute z-10 select-none;
+  }
+
+  /* Tombol ikon persegi (akun, keranjang, menu) */
+  .icon-btn {
+    @apply flex h-10 w-10 items-center justify-center rounded-lg border border-brand-solid text-brand-solid transition duration-200 hover:bg-brand-solid hover:text-white active:scale-95;
+  }
+
+  /* Link footer */
+  .footer-link {
+    @apply block py-1 text-[13px] text-gray-300 transition duration-200 hover:translate-x-1 hover:text-white;
+  }
+}

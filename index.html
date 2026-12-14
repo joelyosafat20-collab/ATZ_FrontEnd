@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pet Pedia — Semua Kebutuhan Hewan Kesayangan</title>
+  <meta name="description" content="Temukan kebutuhan terbaik untuk hewan kesayanganmu di Pet Pedia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./output.css" />
+</head>
+<body>
+<main class="min-h-screen overflow-hidden">
+
+  <!-- Header -->
+  <header class="container-page relative flex items-center justify-between py-6 md:grid md:grid-cols-[1fr_auto_1fr]">
+    <a href="#home" class="text-xl font-semibold tracking-tight"><span class="text-brand">Pet</span> <span class="text-coral">Pedia</span></a>
+    <nav id="menu" class="absolute left-5 right-5 top-20 z-20 hidden flex-col gap-4 rounded-xl bg-white p-5 text-sm font-medium shadow-lg md:static md:flex md:flex-row md:gap-9 md:p-0 md:shadow-none">
+      <a href="#home" class="text-brand">Beranda</a>
+      <a href="#about" class="hover:text-brand">Tentang Kami</a>
+      <a href="#products" class="hover:text-brand">Produk</a>
+      <a href="#reviews" class="hover:text-brand">Review</a>
+    </nav>
+    <div class="flex items-center justify-end gap-3">
+      <a href="#account" class="icon-btn" aria-label="Akun">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg>
+      </a>
+      <a href="#cart" class="icon-btn" aria-label="Keranjang">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.4 9a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9Z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/></svg>
+      </a>
+      <button id="menu-btn" class="icon-btn md:hidden" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="container-page grid items-center gap-12 py-10 md:grid-cols-[1.15fr_1fr] lg:gap-16 lg:py-16 py-5">
+    <div>
+      <h1 class="text-4xl font-medium leading-[1.15] tracking-tight sm:text-5xl lg:text-[2.75rem] xl:text-5xl">Semua Kebutuhan <i class="hl-brand">Hewan</i><br class="hidden sm:block" /> <i class="hl-coral">Kesayangan</i> Ada di Sini</h1>
+      <p class="mt-6 max-w-md text-sm leading-6 text-gray-600">Karena mereka bagian dari keluarga, berikan yang terbaik untuk anabul kesayanganmu. Semua kebutuhan mereka kini bisa kamu temukan di satu tempat yang penuh kasih, nyaman, lengkap, dan terpercaya untuk menemani setiap momen bahagia bersama.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#products" class="btn-solid px-7 py-2.5 text-sm">Lihat Produk</a>
+        <a href="#reviews" class="btn-outline px-7 py-2.5 text-sm">Lihat Review</a>
+      </div>
+    </div>
+    <div class="relative ml-auto w-full max-w-md">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="flex flex-col gap-3">
+          <div class="ml-[16%] aspect-[142/108] overflow-hidden rounded-tl-[72px] rounded-tr-[36px] rounded-br-[36px] rounded-bl-[14px] bg-tint-hero-1">
+            <img src="img/home-01.png" alt="Anjing bulldog memakai hoodie" class="img-fill" />
+          </div>
+          <div class="aspect-[172/108] overflow-hidden rounded-tl-[20px] rounded-tr-[72px] rounded-br-[72px] rounded-bl-[36px] bg-tint-hero-3">
+            <img src="img/home-03.png" alt="Kucing mengangkat kaki" class="img-fill" />
+          </div>
+        </div>
+        <div class="mt-[14%] aspect-[173/182] overflow-hidden rounded-t-[88px] rounded-b-[24px] bg-tint-hero-2">
+          <img src="img/home-02.png" alt="Anak anjing golden retriever" class="img-fill" />
+        </div>
+      </div>
+      <img src="img/star-01.svg" alt="" aria-hidden="true" class="deco left-[47%] top-0 w-[8%]" />
+      <img src="img/star-02.svg" alt="" aria-hidden="true" class="deco -bottom-[3%] left-[47%] w-[8%]" />
+      <img src="img/ball-01.png" alt="" aria-hidden="true" class="deco -left-[1%] top-[36%] w-[8.5%]" />
+      <img src="img/ball-02.svg" alt="" aria-hidden="true" class="deco right-0 top-[3%] w-[8%]" />
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container-page py-16">
+    <div class="relative flex flex-col items-center text-center lg:min-h-[26rem] lg:justify-center">
+      <div class="mb-8 grid w-full max-w-sm grid-cols-4 items-center gap-2 lg:contents">
+        <div class="w-full overflow-hidden bg-tint-cta lg:absolute aspect-[103/114] rounded-b-[999px] lg:left-[2%] lg:top-0 lg:w-[13.4%]"><img src="img/cta-01.png" alt="Anak kucing di latar biru" class="img-fill" /></div>
+        <div class="w-full overflow-hidden bg-tint-cta lg:absolute aspect-[103/114] rounded-b-[999px] lg:right-[2%] lg:top-0 lg:w-[13.4%]"><img src="img/cta-02.png" alt="Dua anak anjing golden" class="img-fill" /></div>
+        <div class="w-full overflow-hidden bg-tint-cta lg:absolute aspect-[122/102] rounded-t-[999px] lg:bottom-0 lg:left-[10%] lg:w-[16%]"><img src="img/cta-03.png" alt="Anjing berbulu hitam putih" class="img-fill" /></div>
+        <div class="w-full overflow-hidden bg-tint-cta lg:absolute aspect-[122/102] rounded-t-[999px] lg:bottom-0 lg:right-[10%] lg:w-[16%]"><img src="img/cta-04.png" alt="Kucing putih" class="img-fill" /></div>
+      </div>
+
+      <h2 class="mx-auto max-w-xl text-3xl font-semibold leading-tight"><i class="hl-brand">Lengkapi Kebutuhan</i> Anabulmu Sekarang<br class="hidden sm:block" /> dan Buat Mereka Bahagia <i class="hl-coral">Setiap Hari</i></h2>
+      <p class="mx-auto mt-4 max-w-lg text-[13px] leading-5 text-gray-600">Hanya dengan satu klik, temukan perlengkapan untuk membuat hewan kesayanganmu tetap bahagia, sehat, dan penuh energi setiap hari di rumah yang nyaman, aman, dan penuh kasih.</p>
+      <div class="mt-6 flex justify-center gap-3">
+        <a href="#products" class="btn-solid px-6 py-1.5">Lihat Produk</a>
+        <a href="#reviews" class="btn-outline px-6 py-1.5">Lihat Review</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-footer px-5 pb-8 pt-12 text-white">
+    <div class="mx-auto flex max-w-6xl flex-col gap-10 md:flex-row md:justify-between">
+      <div class="md:w-[35%]">
+        <a href="#home" class="text-2xl font-medium"><span class="text-brand">Pet</span> <span class="text-coral">Pedia</span></a>
+        <p class="mt-3 max-w-xs text-[13px] leading-5 text-gray-300">Ruang istimewa di mana kamu bisa bersantai sambil bermain dengan hewan-hewan lucu.</p>
+        <form class="mt-6 flex items-center rounded-lg border border-brand-solid p-1.5 transition focus-within:ring-2 focus-within:ring-brand-solid/50">
+          <input type="email" aria-label="Email" placeholder="Input your email" class="w-full bg-transparent px-3 text-sm text-white outline-none placeholder:text-gray-400" />
+          <button type="submit" aria-label="Kirim email" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-brand-solid text-white transition duration-200 hover:bg-brand-dark active:scale-95">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M3.4 20.4 21.9 12 3.4 3.6 3.3 10.1l13.2 1.9-13.2 1.9.1 6.5Z"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="grid grid-cols-2 gap-8 sm:flex sm:justify-between md:w-[57%]">
+        <div>
+          <h3 class="mb-4 text-sm font-semibold">Link Navigasi</h3>
+          <a href="#home" class="footer-link">Beranda</a>
+          <a href="#about" class="footer-link">Tentang Kami</a>
+          <a href="#products" class="footer-link">Produk</a>
+          <a href="#reviews" class="footer-link">Testimoni</a>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold">Kategori Produk</h3>
+          <a href="#shop" class="footer-link">Snack</a>
+          <a href="#shop" class="footer-link">Mainan</a>
+          <a href="#shop" class="footer-link">Aksesoris</a>
+          <a href="#shop" class="footer-link">Perlengkapan</a>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold">Our Social Media</h3>
+          <a href="#" class="footer-link">Instagram</a>
+          <a href="#" class="footer-link">Tiktok</a>
+          <a href="#" class="footer-link">Facebook</a>
+          <a href="#" class="footer-link">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <p class="mt-12 text-center text-xs text-gray-200">© Copyright Pet Pedia 2025</p>
+  </footer>
+
+
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/script.js" defer></script>
+<script src="js/gsap.js" defer></script>
+</body>
+</html>
